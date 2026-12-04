@@ -1,0 +1,44 @@
+[2026-05-09 02:03:10] [86.126.144.227] Execution time limit: 890 seconds (PHP max_execution_time: 900)
+[2026-05-09 02:03:10] [86.126.144.227] Starting reindex for JetBackup Linux
+[2026-05-09 02:03:10] [86.126.144.227] Execution time: 0
+[2026-05-09 02:03:10] [86.126.144.227] TTL time: 890
+[2026-05-09 02:03:10] [86.126.144.227] Hiding all destination snapshots
+[2026-05-09 02:03:10] [86.126.144.227] Execution time: 0
+[2026-05-09 02:03:10] [86.126.144.227] TTL time: 890
+[2026-05-09 02:03:24] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:24] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:24] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:25] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:25] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:26] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:26] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:26] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:27] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:27] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:28] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:28] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:28] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:28] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:29] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:29] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:29] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:29] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:29] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] [_reindexSnapshots] Page 0 completed (25 backups, 25 total)
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] 	[_handleJBSnapshot] Snapshot found on local database, skipping import
+[2026-05-09 02:03:30] [86.126.144.227] [_reindexSnapshots] Page 1 completed (5 backups, 30 total)
+[2026-05-09 02:03:30] [86.126.144.227] Execution time: 20
+[2026-05-09 02:03:30] [86.126.144.227] TTL time: 890
+[2026-05-09 02:03:30] [86.126.144.227] Removing all unneeded snapshots
+[2026-05-09 02:03:30] [86.126.144.227] Completed!
+[2026-05-09 02:03:30] [86.126.144.227] Total time: 890

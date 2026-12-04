@@ -1,0 +1,46 @@
+# --- audit 2026-10-25 (2): LiteSpeed NU mosteneste rewrite-urile din radacina, le Fortez si aici ---
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://semnalulbuzau.xyz/wp/$1 [R=301,L]
+# REST listeaza administratorul cu adresa personala de email in slug
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_URI} ^/wp/wp-json/wp/v2/users
+RewriteRule .* - [F,L]
+</IfModule>
+
+# --- audit 2026-10-25: amprentele de instalare nu se servesc public (FilesMatch din radacina NU se mosteneste aici) ---
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^(readme\.html|license\.txt)$ - [F,L]
+</IfModule>
+
+<FilesMatch "^(readme\.html|license\.txt|web\.config|wp-config-sample\.php|ai1wm-manify\.php)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+
+# BEGIN WordPress
+# The directives (lines) between "BEGIN WordPress" and "END WordPress" are
+# dynamically generated, and should only be modified via WordPress filters.
+# Any changes to the directives between these markers will be overwritten.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /wp/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /wp/index.php [L]
+</IfModule>
+
+# END WordPress

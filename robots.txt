@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# /wp/ este o instalare WordPress ramasa (blog gol, titlul "My Blog"), nu face parte din site
+Disallow: /wp/
+
+Sitemap: https://semnalulbuzau.xyz/sitemap.xml
